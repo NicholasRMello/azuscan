@@ -1,0 +1,24 @@
+# binaries produced by the build
+/azuscan
+*.exe
+
+# test coverage output
+/cover
+/cover.*
+/cover_*.out
+*.out
+
+# generated reports and local JSON configs
+*.json
+.env
+
+# local tools and editors
+.claude/
+.github/modernize/
+.vscode/
+.idea/
+
+# internal development notes
+CLAUDE.md
+SPRINTS.md
+/specs/
